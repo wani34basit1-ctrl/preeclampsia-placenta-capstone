@@ -113,5 +113,3 @@ Run the scripts in this order, from the main project folder. The list of core ge
 - **Data:** Ackerman et al. 2023, *Hypertension*, GEO accession GSE203507.
 - **DESeq2:** [Love et al. 2014](https://doi.org/10.1186/s13059-014-0550-8). **PyDESeq2:** [Muzellec et al. 2023](https://doi.org/10.1093/bioinformatics/btad547).
 - **Hallmark gene sets:** MSigDB v2024.1, [Liberzon et al. 2015](https://doi.org/10.1016/j.cels.2015.12.004).
-
-I worked through this project step by step with guidance from an AI assistant (Claude), which also helped write the code and this README. I ran every step myself.
