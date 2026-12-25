@@ -1,0 +1,101 @@
+pathway,direction,hits,set_size,pvalue,genes,padj
+Hypoxia,up,21,176,4.501867414761185e-14,AK4;BHLHE40;CP;DUSP1;ERO1A;ERRFI1;GALK1;GAPDH;HK2;INHA;LDHA;MXI1;NDRG1;P4HA1;PFKP;PLIN2;SCARB1;SLC2A3;STC1;TMEM45A;TPBG,4.5018674147611844e-12
+Glycolysis,up,13,177,2.306033908361615e-06,AK4;ANG;ERO1A;GALK1;HK2;LDHA;MXI1;P4HA1;PFKP;PLOD2;SPAG4;STC1;TPBG,0.00011530169541808076
+MTORC1 signaling,up,12,194,3.509901667275421e-05,AK4;BHLHE40;ERO1A;GAPDH;GLA;HK2;LDHA;P4HA1;PLOD2;SCD;SLC2A3;STC1,0.0011699672224251404
+Estrogen response late,up,8,172,0.005054567932383739,FLNB;GLA;GPER1;LTF;NRIP1;SCARB1;SERPINA3;TPBG,0.12636419830959347
+Epithelial mesenchymal transition,up,8,186,0.008056433667521169,CXCL8;FSTL3;HTRA1;INHBA;MFAP5;PLOD2;SLC6A8;THBS2,0.16112867335042336
+Estrogen response early,down,3,180,0.0174843672434548,OLFML3;SLC1A1;TBC1D30,0.2729274611107655
+Inflammatory response,up,7,178,0.020663659294153727,CCRL2;CXCL8;CXCR6;EBI3;EDN1;INHBA;TPBG,0.2729274611107655
+Estrogen response early,up,7,180,0.021834196888861238,BHLHE40;FLNB;GLA;NRIP1;SCARB1;SH3BP5;TPBG,0.2729274611107655
+TNFA signaling via NFKB,up,7,185,0.02496264672777604,BHLHE40;CCRL2;DUSP1;EDN1;F2RL1;INHBA;SLC2A3,0.27736274141973377
+KRAS signaling up,up,6,168,0.047284989367536466,ENG;ERO1A;F2RL1;GALNT3;INHBA;SERPINA3,0.4728498936753647
+IL2 STAT5 signaling,up,6,177,0.0583038922647774,BHLHE40;HK2;NDRG1;P4HA1;PLIN2;SLC2A3,0.5300353842252491
+Apical junction,down,2,174,0.104609384566182,CADM3;NLGN3,0.8717448713848501
+Heme metabolism,down,2,184,0.11496073997258373,ACKR1;FN3K,0.8843133844044903
+Complement,up,5,175,0.14006379832921523,ANG;CALM1;CP;F8;LTF,1.0
+Interferon alpha response,up,3,94,0.1841066955947916,CCRL2;PROCR;TRIM14,1.0
+Coagulation,up,3,103,0.2208452690991123,ANG;F8;HTRA1,1.0
+KRAS signaling DN,down,1,98,0.27320251473435,ITGB1BP2,1.0
+Cholesterol homeostasis,up,2,68,0.2913638828078172,ERRFI1;SCD,1.0
+Fatty acid metabolism,down,1,138,0.36354011470403147,RDH16,1.0
+UV response DN,up,3,136,0.3635644182894107,BHLHE40;DUSP1;KIT,1.0
+UV response up,down,1,144,0.37616544777395955,MAPK8IP2,1.0
+Angiogenesis,up,1,32,0.4000895022962622,STC1,1.0
+Androgen response,up,2,92,0.4288344729203089,NDRG1;SCD,1.0
+Complement,down,1,175,0.43781639296507757,F5,1.0
+Inflammatory response,down,1,178,0.4434759170734838,SLAMF1,1.0
+Myogenesis,up,3,161,0.4704104509156259,BHLHE40;SCD;SLC6A8,1.0
+Reactive oxygen species pathway,up,1,46,0.5209380940356438,PFKP,1.0
+p53 pathway,up,3,184,0.5615372100022593,KRT17;NDRG1;PROCR,1.0
+Adipogenesis,up,3,185,0.5652920826109289,LEP;PLIN2;SCARB1,1.0
+TGF beta signaling,up,1,54,0.5788873120311402,ENG,1.0
+MYC targets V2,up,1,56,0.5922623091776472,HK2,1.0
+IL6 JAK STAT3 signaling,up,1,75,0.7002004015768863,EBI3,1.0
+Spermatogenesis,up,1,78,0.7144511220976244,ADAM2,1.0
+Xenobiotic metabolism,up,2,160,0.7267367910780241,CYP26A1;CYP2J2,1.0
+Bile acid metabolism,up,1,89,0.7612306461092069,DIO2,1.0
+Apical junction,up,2,174,0.7690725720537482,CLDN6;COL17A1,1.0
+Protein secretion,up,1,94,0.7799195299831675,GLA,1.0
+KRAS signaling DN,up,1,98,0.7938285186939013,EDN1,1.0
+Heme metabolism,up,2,184,0.795788560816802,MXI1;SLC6A8,1.0
+Interferon gamma response,up,2,189,0.8081168492384149,PFKP;TRIM14,1.0
+Unfolded protein response,up,1,105,0.8161196281133908,ERO1A,1.0
+Fatty acid metabolism,up,1,138,0.8931042580424147,LDHA,1.0
+UV response up,up,1,144,0.9031956393193568,SLC6A8,1.0
+Allograft rejection,up,1,155,0.9193223858879103,INHBA,1.0
+Oxidative phosphorylation,up,1,184,0.9502346653014612,LDHA,1.0
+MYC targets V1,up,1,191,0.9557390465596558,LDHA,1.0
+Mitotic spindle,up,1,198,0.9606437907243881,FLNB,1.0
+Apical surface,up,0,36,1.0,,1.0
+Myogenesis,down,0,161,1.0,,1.0
+Interferon gamma response,down,0,189,1.0,,1.0
+KRAS signaling up,down,0,168,1.0,,1.0
+Mitotic spindle,down,0,198,1.0,,1.0
+MTORC1 signaling,down,0,194,1.0,,1.0
+MYC targets V1,down,0,191,1.0,,1.0
+MYC targets V2,down,0,56,1.0,,1.0
+Interferon alpha response,down,0,94,1.0,,1.0
+Notch signaling,down,0,32,1.0,,1.0
+Peroxisome,down,0,90,1.0,,1.0
+p53 pathway,down,0,184,1.0,,1.0
+Pancreas beta cells,down,0,18,1.0,,1.0
+IL6 JAK STAT3 signaling,down,0,75,1.0,,1.0
+PI3K AKT MTOR signaling,down,0,97,1.0,,1.0
+Protein secretion,down,0,94,1.0,,1.0
+Reactive oxygen species pathway,down,0,46,1.0,,1.0
+Spermatogenesis,down,0,78,1.0,,1.0
+TGF beta signaling,down,0,54,1.0,,1.0
+TNFA signaling via NFKB,down,0,185,1.0,,1.0
+Unfolded protein response,down,0,105,1.0,,1.0
+UV response DN,down,0,136,1.0,,1.0
+Oxidative phosphorylation,down,0,184,1.0,,1.0
+IL2 STAT5 signaling,down,0,177,1.0,,1.0
+Notch signaling,up,0,32,1.0,,1.0
+Apoptosis,up,0,147,1.0,,1.0
+Pancreas beta cells,up,0,18,1.0,,1.0
+Peroxisome,up,0,90,1.0,,1.0
+PI3K AKT MTOR signaling,up,0,97,1.0,,1.0
+Hedgehog signaling,up,0,31,1.0,,1.0
+G2M checkpoint,up,0,188,1.0,,1.0
+WNT beta catenin signaling,up,0,39,1.0,,1.0
+WNT beta catenin signaling,down,0,39,1.0,,1.0
+Adipogenesis,down,0,185,1.0,,1.0
+Allograft rejection,down,0,155,1.0,,1.0
+Androgen response,down,0,92,1.0,,1.0
+Angiogenesis,down,0,32,1.0,,1.0
+Apical surface,down,0,36,1.0,,1.0
+Apoptosis,down,0,147,1.0,,1.0
+Bile acid metabolism,down,0,89,1.0,,1.0
+Cholesterol homeostasis,down,0,68,1.0,,1.0
+Coagulation,down,0,103,1.0,,1.0
+E2F targets,up,0,195,1.0,,1.0
+DNA repair,down,0,144,1.0,,1.0
+E2F targets,down,0,195,1.0,,1.0
+Epithelial mesenchymal transition,down,0,186,1.0,,1.0
+DNA repair,up,0,144,1.0,,1.0
+Estrogen response late,down,0,172,1.0,,1.0
+G2M checkpoint,down,0,188,1.0,,1.0
+Glycolysis,down,0,177,1.0,,1.0
+Hedgehog signaling,down,0,31,1.0,,1.0
+Hypoxia,down,0,176,1.0,,1.0
+Xenobiotic metabolism,down,0,160,1.0,,1.0
